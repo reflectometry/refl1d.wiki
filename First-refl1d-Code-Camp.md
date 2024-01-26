@@ -5,6 +5,12 @@ We will be holding a small refl1d code camp at SNS in September 2024.
 ## Dates
 September 2024, TBD.
 
+## Registration
+Coming soon.
+
+## Accommodation
+Comming soon.
+
 ## Organizers
 - Brian Maranville [NIST]
 - Andrew Caruana [ISIS]
