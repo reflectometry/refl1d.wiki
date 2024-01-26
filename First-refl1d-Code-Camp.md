@@ -9,7 +9,7 @@ September 2024, TBD.
 Coming soon.
 
 ## Accommodation
-Comming soon.
+Coming soon.
 
 ## Organizers
 - Brian Maranville [NIST]
