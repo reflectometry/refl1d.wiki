@@ -3,7 +3,7 @@
 We will be holding a small refl1d code camp at SNS in September 2024.
 
 ## Dates
-September 2024, TBD.
+September 9 to 12 2024
 
 ## Registration
 Coming soon.
