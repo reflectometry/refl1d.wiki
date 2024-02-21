@@ -11,6 +11,12 @@ Coming soon.
 ## Accommodation
 Coming soon.
 
+## Topics
+_(tentative)_
+* Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
+* First pass at implementing a model-selection framework (nested sampler?)
+* Adding features to the model-builder
+
 ## Organizers
 - Brian Maranville [NIST]
 - Andrew Caruana [ISIS]
