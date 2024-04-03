@@ -17,6 +17,7 @@ _(tentative)_
 * First pass at implementing a model-selection framework (nested sampler?)
 * Adding features to the model-builder
 * Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data
+* document oversampling: what it does, how to choose the right sampling density
 
 ## Organizers
 - Brian Maranville [NIST]
