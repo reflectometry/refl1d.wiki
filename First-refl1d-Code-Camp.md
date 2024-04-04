@@ -17,7 +17,9 @@ _(tentative)_
 * First pass at implementing a model-selection framework (nested sampler?)
 * Adding features to the model-builder
 * Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data
-* document oversampling: what it does, how to choose the right sampling density
+* document:
+  * oversampling: what it does, how to choose the right sampling density
+  * different interpretations of roughness at an interface for Nevot-Croce (blending) vs. microsteps (rotation) in magnetic samples
 
 ## Organizers
 - Brian Maranville [NIST]
