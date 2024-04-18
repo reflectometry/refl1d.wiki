@@ -20,6 +20,7 @@ _(tentative)_
 * document:
   * oversampling: what it does, how to choose the right sampling density
   * different interpretations of roughness at an interface for Nevot-Croce (blending) vs. microsteps (rotation) in magnetic samples
+* manually merge recent changes to `master` branch into `webview` (bugfixes)
 
 ## Organizers
 - Brian Maranville [NIST]
