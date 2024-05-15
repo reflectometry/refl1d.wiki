@@ -2,14 +2,19 @@
 
 We will be holding a small refl1d code camp at SNS in September 2024.
 
+The refl1d package is firmly established as one of the main community tools for fitting reflectometry data. It is a flexible package that allows us to build complex models for both magnetic and non-magnetic specular reflectometry. 
+
+
+Within the last year, the developers of refl1d have started working on a browser-based application that lets users optimize their models. This application can run both locally on a user’s computer and be hosted as a web application. It offers rich functionality to optimize and visualize existing models. This code camp aims to jump-start that community effort by assembling representatives from different facilities to work together on the application. 
+
 ## Dates
 September 9 to 12 2024
 
 ## Registration
-Coming soon.
+Information will be available here: https://conference.sns.gov/event/441/
 
 ## Accommodation
-Coming soon.
+It's best to stay onsite at the ORNL Guest House.
 
 ## Topics
 _(tentative)_
@@ -26,10 +31,3 @@ _(tentative)_
 - Brian Maranville [NIST]
 - Andrew Caruana [ISIS]
 - Mat Doucet [ORNL - local organizer]
-
-## Attendees
-| Name | Institution | Fly in | Fly out | Status |
-|------|-------------|--------|---------|--------|
-| A. Caruana | ISIS ||||
-| M. Doucet | ORNL | local | local | -- |
-| B. Maranville | NIST ||||
