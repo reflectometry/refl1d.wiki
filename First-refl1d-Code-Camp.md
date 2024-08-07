@@ -27,7 +27,10 @@ _(tentative)_
   * different interpretations of roughness at an interface for Nevot-Croce (blending) vs. microsteps (rotation) in magnetic samples
 * manually merge recent changes to `master` branch into `webview` (bugfixes)
 * Document/refactor existing layer types that are not commonly known/used.
-* Refactor "export"?
+* Refactor "export"
+* merge cuda library backend
+* improvements to file access
+  * remember working directory between starts
 
 ## Organizers
 - Brian Maranville [NIST]
