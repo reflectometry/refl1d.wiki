@@ -16,8 +16,12 @@ Information will be available here: https://conference.sns.gov/event/441/
 ## Accommodation
 It's best to stay onsite at the ORNL Guest House.
 
-## Topics
+## Work packages
 _(tentative)_
+* **Release bumps dataclass branch as main** (publish to pypi)
+  * document changes
+* **Release webview branch of refl1d as main** (publish to pypi)
+  * document changes
 * Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
 * First pass at implementing a model-selection framework (nested sampler?)
 * Adding features to the model-builder
