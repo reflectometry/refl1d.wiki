@@ -36,6 +36,7 @@ _(tentative)_
 * merge cuda library backend
 * improvements to file access
   * remember working directory between starts
+* Create a new repo for curated examples to be used as a started point or for LLM training
 
 ## Organizers
 - Brian Maranville [NIST]
