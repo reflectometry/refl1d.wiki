@@ -14,7 +14,7 @@ September 9 to 12 2024
 Information will be available here: https://conference.sns.gov/event/441/
 
 ## Accommodation
-It's best to stay onsite at the ORNL Guest House.
+People are staying at various hotels in Oak Ridge
 
 ## Work packages
 _(tentative)_
