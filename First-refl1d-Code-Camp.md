@@ -24,6 +24,7 @@ _(tentative)_
   * document changes
 * Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
 * First pass at implementing a model-selection framework (nested sampler?)
+* capturing fit output programmatically
 * Adding features to the model-builder
 * Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data
 * document:
