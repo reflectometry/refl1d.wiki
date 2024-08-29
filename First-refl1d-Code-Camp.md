@@ -38,6 +38,7 @@ _(tentative)_
   * remember working directory between starts
 * Create a new repo for curated examples to be used as a started point or for LLM training
 * implement "resume fit" for DREAM (Dave)
+* formalize "custom plot" for Fitness/Experiment classes (custom plot panels in GUI)
 
 ## Organizers
 - Brian Maranville [NIST]
