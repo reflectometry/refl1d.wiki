@@ -37,6 +37,7 @@ _(tentative)_
 * improvements to file access
   * remember working directory between starts
 * Create a new repo for curated examples to be used as a started point or for LLM training
+* implement "resume fit" for DREAM (Dave)
 
 ## Organizers
 - Brian Maranville [NIST]
