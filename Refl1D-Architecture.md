@@ -63,6 +63,20 @@ Then
 
 # Refl1D: the applications
 ## refl1d.cli
-Almost the same as [bumps.cli](./Bumps-architecture#bumpscli)
+Almost the same as [bumps.cli](./Bumps-architecture#bumpscli), with a few custom functions adding profile uncertainty plots to
+`export` outputs
+
+## refl1d.gui
+A `WxPython` app that inherits nearly everything from `bumps.gui`, and adds a few custom panels for plotting reflectivity and
+profile
+
+## refl1d.webview
+### refl1d.webview.server
+A webserver that inherits nearly everything from `bumps.webview.server`, adding custom API calls for getting reflectivity data, and creating
+profile plots (and profile uncertainty plots)
+
+### refl1d.webview.client
+A Javascript app written largely with Vue.js components, where most of those components are pulled from the `bumps.webview.client`
+library.  Custom panels are included in `panels.mjs`
 
  
