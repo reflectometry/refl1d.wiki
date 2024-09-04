@@ -2,7 +2,7 @@
 ### connection to bumps:
 * uses `bumps.parameter.Parameter` objects everywhere that parameters are needed
 * defines a class `refl1d.experiment.Experiment` that can be used as a model in `bumps.fitproblem.FitProblem`
-(that implements the `bumps.fitproblem.Fitness` interface)
+  * providing `nllf()`, `residuals()` and `parameters()` methods
 
 ## Defining a reflectometry model
 ### Defining a sample
