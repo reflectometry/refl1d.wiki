@@ -3,7 +3,6 @@
 There are a number of fitting engines included in `bumps.fitters`.  Each of these is initialized with different arguments to control how they operate, but once started they share a similar theory of operation:
 
 ```mermaid
-%%{init: {"flowchart": {"htmlLabels": false}} }%%
 ---
 title: Bumps Fitting loop
 ---
