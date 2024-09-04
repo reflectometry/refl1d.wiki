@@ -7,5 +7,8 @@
 * [2024-02-21](catchup_20240221)
 
 ## Code Camps
-* [2024 Code Camp](First-refl1d-Code-Camp)
-   * [Bumps fitting overview](bumps-fitting)
+<details open><summary><a href="First-refl1d-Code-Camp">2024</a></summary>
+
+* [Bumps fitting overview](bumps-fitting)
+
+</details>
