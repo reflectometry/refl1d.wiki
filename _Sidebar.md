@@ -9,6 +9,6 @@
 ## Code Camps
 <details open><summary><a href="First-refl1d-Code-Camp">2024</a></summary>
 
-* [Bumps fitting overview](bumps-fitting)
+* [Bumps fitting loop](bumps-fitting)
 
 </details>
