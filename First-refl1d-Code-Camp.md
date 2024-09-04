@@ -20,8 +20,10 @@ People are staying at various hotels in Oak Ridge
 _(tentative)_
 * **Release bumps dataclass branch as main** (publish to pypi) (Kienzle)
   * document changes
+  * check conda-forge status
 * **Release webview branch of refl1d as main** (publish to pypi) (Kienzle + Maranville)
   * document changes
+  * register new conda-forge feedstock for refl1d
 * Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
 * First pass at implementing a model-selection framework (nested sampler?) (Caruana)
 * capturing fit output programmatically (Krzywon)
