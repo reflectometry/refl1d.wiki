@@ -27,19 +27,23 @@ to extract `Parameter` uncertainties and correlations statistically.
 ## bumps.cli
 * For running fits in batch mode or non-interactively, exporting all the fit results to an output folder on completion.
 * Extremely useful for fitting on HPC infrastructure (e.g. SLURM jobs)
+* evaluates a user-provided python "model file" defining a `FitProblem`, and calls one of the `bumps.fitters` classes to execute the fit.
 
 ## bumps.gui
 * The original `WxPython` GUI for `bumps`
+* can load `FitProblem` from user-provided python "model file"
 * allows interactive modification of the loaded `FitProblem`
    * select/deselect fit parameters
    * modify parameter values
    * realtime feedback in `data` panel
-* controls for starting and monitoring fits
+* has controls for starting and monitoring fits
    * convergence plot
    * plots of the statistical outputs of `DREAM` fits.
 
 ## bumps.webview
 A recently-developed second GUI for `bumps`, based on a web server (with bidirectional `socket.io` server included).
-* replicates all the panels in `bumps.gui`
-* uses `plotly` for interactive plots on the web
+* replicates all the visualizations and controls from `bumps.gui` in a web interface
+* can load JSON-serialized `dataclass`-based models, or python model files
+* has fully-serializable (saveable) user fit sessions, including history
 * enables interacting with fit sessions running remotely on HPC (by forwarding the web ports)
+* server is based on `asyncio`, and can be run embedded in a Jupyter notebook
