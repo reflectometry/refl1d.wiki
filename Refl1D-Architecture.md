@@ -61,5 +61,8 @@ Then
 * $residuals = (R_{data} - R_{calc}) / dR_{data}$
 * $nllf = \sum (residuals^2)$
 
+# Refl1D: the applications
+## refl1d.cli
+Almost the same as [bumps.cli](./Bumps-architecture#bumpscli)
 
  
