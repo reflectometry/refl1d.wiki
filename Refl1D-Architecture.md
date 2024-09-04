@@ -42,7 +42,7 @@ First, a set of "profiles" is drawn based on the **sample** layers, where
 
 ### Reflectivity
 $R_{calc}$ is calculated from the profiles above.  The inputs to the `reflectivity` function include
-* the $Q$ values at which to calculate and
+* the $Q$ values at which to calculate (from the **probe** object)
 * a table of values of 
    * $z$, rho, irho, rhoM, thetaM for the sample
 
