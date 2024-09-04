@@ -77,6 +77,6 @@ profile plots (and profile uncertainty plots)
 
 ### refl1d.webview.client
 A Javascript app written largely with Vue.js components, where most of those components are pulled from the `bumps.webview.client`
-library.  Custom panels are included in `panels.mjs`
+library.  Custom panels are added in `panels.mjs`
 
  
