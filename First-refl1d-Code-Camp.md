@@ -18,22 +18,22 @@ People are staying at various hotels in Oak Ridge
 
 ## Work packages
 _(tentative)_
-* **Release bumps dataclass branch as main** (publish to pypi)
+* **Release bumps dataclass branch as main** (publish to pypi) (Kienzle)
   * document changes
-* **Release webview branch of refl1d as main** (publish to pypi)
+* **Release webview branch of refl1d as main** (publish to pypi) (Kienzle + Maranville)
   * document changes
 * Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
-* First pass at implementing a model-selection framework (nested sampler?)
-* capturing fit output programmatically
-* Adding features to the model-builder
-* Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data
+* First pass at implementing a model-selection framework (nested sampler?) (Caruana)
+* capturing fit output programmatically (Krzywon)
+* Adding features to the model-builder 
+* Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data (Caruana)
 * document:
   * oversampling: what it does, how to choose the right sampling density
   * different interpretations of roughness at an interface for Nevot-Croce (blending) vs. microsteps (rotation) in magnetic samples
 * manually merge recent changes to `master` branch into `webview` (bugfixes)
 * Document/refactor existing layer types that are not commonly known/used.
-* Refactor "export"
-* merge cuda library backend
+* Refactor "export" (Maranville)
+* merge cuda library backend (Maranville)
 * improvements to file access
   * remember working directory between starts
 * Create a new repo for curated examples to be used as a started point or for LLM training
