@@ -92,6 +92,7 @@ _(tentative)_
 * **Release webview branch of refl1d as main** (publish to pypi) (Kienzle + Maranville)
   * document changes
   * register new conda-forge feedstock for refl1d
+* implement code signing workflow for MacOS (executables)
 * Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
 * First pass at implementing a model-selection framework (nested sampler?) (Caruana)
 * capturing fit output programmatically (Krzywon)
