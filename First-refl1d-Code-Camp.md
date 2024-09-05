@@ -53,7 +53,6 @@ People are staying at various hotels in Oak Ridge
 <details>
 <summary>September 11, Wednesday</summary>
 
-Refl1d Code Camp
 | Date       | Time          | Event                                      | Lead                   | Place       |
 |------------|---------------|--------------------------------------------|------------------------|-------------|
 | September 11, 2024 | 8:45am – 9:00am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
@@ -71,7 +70,6 @@ Refl1d Code Camp
 <details>
 <summary>September 12, Thursday</summary>
 
-Refl1d Code Camp
 | Date       | Time          | Event                                      | Lead                   | Place       |
 |------------|---------------|--------------------------------------------|------------------------|-------------|
 | September 12, 2024 | 8:45am – 9:00am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
