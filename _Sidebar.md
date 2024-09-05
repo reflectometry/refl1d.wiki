@@ -12,5 +12,6 @@
 * [Bumps architecture](Bumps-architecture)
 * [Bumps fitting loop](bumps-fitting)
 * [Refl1D architecture](Refl1d-architecture)
+* [Distributing applications](Distributing-applications)
 
 </details>
