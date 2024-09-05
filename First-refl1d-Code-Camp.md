@@ -50,6 +50,42 @@ People are staying at various hotels in Oak Ridge
 
 </details>
 
+<details>
+<summary>September 11, Wednesday</summary>
+
+Refl1d Code Camp
+| Date       | Time          | Event                                      | Lead                   | Place       |
+|------------|---------------|--------------------------------------------|------------------------|-------------|
+| September 11, 2024 | 8:45am – 9:00am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
+| September 11, 2024 | 9:00am – 10:00am| Curated examples for LLMs – others may work on tasks | All            | C156, 8600  |
+| September 11, 2024 | 10:00am – 10:30am| Morning Break – Coffee and Drinks          | All                    | C156, 8600  |
+| September 11, 2024 | 10:30am – 12:00pm| Curated examples for LLMs – part II        | All                    | C156, 8600  |
+| September 11, 2024 | 12:00pm – 12:45pm| Lunch & LLM presentation                   | TBD                    | C156, 8600  |
+| September 11, 2024 | 12:45pm – 15:00pm| Architecture – part III                    | All                    | C156, 8600  |
+| September 11, 2024 | 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
+| September 11, 2024 | 15:20pm – 16:50pm| Architecture – part IV                     | All                    | C156, 8600  |
+| September 11, 2024 | 16:50-17:00     | Closing remarks                            | Mathieu Doucet         | C156, 8600  |
+
+</details>
+
+<details>
+<summary>September 12, Thursday</summary>
+
+Refl1d Code Camp
+| Date       | Time          | Event                                      | Lead                   | Place       |
+|------------|---------------|--------------------------------------------|------------------------|-------------|
+| September 12, 2024 | 8:45am – 9:00am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
+| September 12, 2024 | 9:00am – 10:00am| Review PRs – finish work                    | All                    | C156, 8600  |
+| September 12, 2024 | 10:00am – 10:30am| Morning Break – Coffee and Drinks          | All                    | C156, 8600  |
+| September 12, 2024 | 10:30am – 12:00pm| Review PRs – finish work                    | All                    | C156, 8600  |
+| September 12, 2024 | 12:00pm – 12:45pm| Lunch & SasView development approach        | Jeff (NCNR)            | C156, 8600  |
+| September 12, 2024 | 12:45pm – 15:00pm| Wrap-up: update on what was achieved       | All                    | C156, 8600  |
+| September 12, 2024 | 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
+| September 12, 2024 | 15:20pm – 16:50pm| Wrap-up: planning for next steps            | All                    | C156, 8600  |
+| September 12, 2024 | 16:50-17:00     | Closing remarks                            | Mathieu Doucet         | C156, 8600  |
+
+</details>
+
 ## Work packages
 _(tentative)_
 * **Release bumps dataclass branch as main** (publish to pypi) (Kienzle)
