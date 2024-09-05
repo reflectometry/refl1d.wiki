@@ -42,8 +42,8 @@ People are staying at various hotels in Oak Ridge
 | September 10, 2024| 9:10am – 10:30am| Architecture discussion – others may work on tasks | All            | C156, 8600  |
 | September 10, 2024| 10:30am – 11:00am| Morning Break: Group photo in the lobby of Building 8600, Coffee and Drinks | All | SNS Lobby |
 | September 10, 2024| 11:00am – 12:30pm| Architecture discussion – part II          | All                    | C156, 8600  |
-| September 10, 2024| 12:30pm – 1:00pm | Lunch and Brian’s Talk                     | Brian Maranville (NIST)| C156, 8600  |
-| September 10, 2024| 1:00pm – 15:00pm | STFC update: Epic and Dev team structure   | Andrew Caruana (STFC)  | C156, 8600  |
+| September 10, 2024| 12:30pm – 13:00pm | Lunch and Brian’s Talk                     | Brian Maranville (NIST)| C156, 8600  |
+| September 10, 2024| 13:00pm – 13:30pm | STFC update: Epic and Dev team structure   | Andrew Caruana (STFC)  | C156, 8600  |
 | September 10, 2024| 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
 | September 10, 2024| 15:20pm – 16:50pm| Nested sampler discussion – others may work on tasks | All            | C156, 8600  |
 | September 10, 2024| 16:50-17:00     | Closing remarks                            | Mathieu Doucet         | C156, 8600  |
