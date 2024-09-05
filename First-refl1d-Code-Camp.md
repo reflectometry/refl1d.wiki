@@ -59,7 +59,7 @@ People are staying at various hotels in Oak Ridge
 | September 11, 2024 | 9:00am – 10:00am| Curated examples for LLMs – others may work on tasks | All            | C156, 8600  |
 | September 11, 2024 | 10:00am – 10:30am| Morning Break – Coffee and Drinks          | All                    | C156, 8600  |
 | September 11, 2024 | 10:30am – 12:00pm| Curated examples for LLMs – part II        | All                    | C156, 8600  |
-| September 11, 2024 | 12:00pm – 12:45pm| Lunch & LLM presentation                   | TBD                    | C156, 8600  |
+| September 11, 2024 | 12:00pm – 12:45pm| Lunch & LLM presentation                   | Changwoo Do                    | C156, 8600  |
 | September 11, 2024 | 12:45pm – 15:00pm| Architecture – part III                    | All                    | C156, 8600  |
 | September 11, 2024 | 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
 | September 11, 2024 | 15:20pm – 16:50pm| Architecture – part IV                     | All                    | C156, 8600  |
