@@ -17,70 +17,73 @@ Information will be available here: https://conference.sns.gov/event/441/
 People are staying at various hotels in Oak Ridge
 
 ## Agenda
-<details open><summary>September 9, Monday</summary>
+<details open>
+<summary>September 9, 2024</summary>
 
-| Date       | Time          | Event                                      | Lead                   | Place       |
-|------------|---------------|--------------------------------------------|------------------------|-------------|
-| September 9, 2024 | 8:15am – 8:45am | Event Registration                         | Abby Forgety           | Lobby, 8600 |
-| September 9, 2024 | 8:45am – 9:00am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
-| September 9, 2024 | 9:00am – 9:30am | Set up computers                           | Brian Maranville (NIST)| C156, 8600  |
-| September 9, 2024 | 9:30am – 10:00am| Morning Break – Coffee and Drinks          | All                    | C156, 8600  |
-| September 9, 2024 | 10:00am – 11:00am| Set up computers (continued)               | All                    | C156, 8600  |
-| September 9, 2024 | 11:00am – 12:00pm| Refl1D Architecture                        | Brian Maranville (NIST)| C156, 8600  |
-| September 9, 2024 | 12:00pm – 12:45pm| GitHub Tutorial and Lunch                   | All                    | C156, 8600  |
-| September 9, 2024 | 12:45pm – 15:00pm| Go through tasks list and split in teams    | Brian, Andrew, and Mat | C156, 8600  |
-| September 9, 2024 | 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
-| September 9, 2024 | 15:20pm – 16:50pm| Housekeeping: how to contribute, PRs, reviews, etc... | Brian Maranville | C156, 8600  |
-| September 9, 2024 | 16:50-17:00     | Closing remarks                            | Mathieu Doucet         | C156, 8600  |
-
-</details>
-<details><summary>September 10, Tuesday</summary>
-
-| Date       | Time          | Event                                      | Lead                   | Place       |
-|------------|---------------|--------------------------------------------|------------------------|-------------|
-| September 10, 2024| 9:00am – 9:10am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
-| September 10, 2024| 9:10am – 10:30am| Architecture discussion – others may work on tasks | All            | C156, 8600  |
-| September 10, 2024| 10:30am – 11:00am| Morning Break: Group photo in the lobby of Building 8600, Coffee and Drinks | All | SNS Lobby |
-| September 10, 2024| 11:00am – 12:30pm| Architecture discussion – part II          | All                    | C156, 8600  |
-| September 10, 2024| 12:30pm – 13:00pm | Lunch and Brian’s Talk                     | Brian Maranville (NIST)| C156, 8600  |
-| September 10, 2024| 13:00pm – 13:30pm | STFC update: Epic and Dev team structure   | Andrew Caruana (STFC)  | C156, 8600  |
-| September 10, 2024| 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
-| September 10, 2024| 15:20pm – 16:50pm| Nested sampler discussion – others may work on tasks | All            | C156, 8600  |
-| September 10, 2024| 16:50-17:00     | Closing remarks                            | Mathieu Doucet         | C156, 8600  |
+Time | Event | Lead | Place
+--- | --- | --- | ---
+8:15am – 8:45am | Event Registration | Abby Forgety | Lobby, 8600
+8:45am – 9:00am | Opening Remarks | Mathieu Doucet | C156, 8600
+9:00am – 9:30am | Set up computers | Brian Maranville (NIST) | C156, 8600
+9:30am – 10:00am | Morning Break – Coffee and Drinks | All | C156, 8600
+10:00am – 11:00am | Set up computers (continued) | All | C156, 8600
+11:00am – 12:00pm | Refl1D Architecture | Brian Maranville (NIST) | C156, 8600
+12:00pm – 12:45pm | Git Tutorial and Lunch | Pete Peterson | C156, 8600
+12:45pm – 15:00pm | Go through tasks list and split in teams | Brian, Andrew, and Mat | C156, 8600
+15:00pm – 15:20pm | Afternoon Break – Coffee and Drinks | All | C156, 8600
+15:20pm – 16:50pm | Housekeeping: how to contribute, PRs, reviews, etc... | Brian Maranville | C156, 8600
+16:50-17:00 | Closing remarks | Mathieu Doucet | C156, 8600
 
 </details>
 
 <details>
-<summary>September 11, Wednesday</summary>
+<summary>September 10, 2024</summary>
 
-| Date       | Time          | Event                                      | Lead                   | Place       |
-|------------|---------------|--------------------------------------------|------------------------|-------------|
-| September 11, 2024 | 8:45am – 9:00am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
-| September 11, 2024 | 9:00am – 10:00am| Curated examples for LLMs – others may work on tasks | All            | C156, 8600  |
-| September 11, 2024 | 10:00am – 10:30am| Morning Break – Coffee and Drinks          | All                    | C156, 8600  |
-| September 11, 2024 | 10:30am – 12:00pm| Curated examples for LLMs – part II        | All                    | C156, 8600  |
-| September 11, 2024 | 12:00pm – 12:45pm| Lunch & LLM presentation                   | Changwoo Do                    | C156, 8600  |
-| September 11, 2024 | 12:45pm – 15:00pm| Architecture – part III                    | All                    | C156, 8600  |
-| September 11, 2024 | 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
-| September 11, 2024 | 15:20pm – 16:50pm| Architecture – part IV                     | All                    | C156, 8600  |
-| September 11, 2024 | 16:50-17:00     | Closing remarks                            | Mathieu Doucet         | C156, 8600  |
+Time | Event | Lead | Place
+--- | --- | --- | ---
+9:00am – 9:10am | Opening Remarks | Mathieu Doucet | C156, 8600
+9:10am – 10:30am | Architecture discussion – others may work on tasks | All | C156, 8600
+10:30am – 11:00am | Morning Break:<br>- Group photo in the lobby of Building 8600<br>- Coffee and Drinks | All | SNS Lobby
+11:00am – 12:00pm | Architecture discussion – part II | All | C156, 8600
+12:00pm – 13:00pm | Lunch and Brian’s Talk<br>“Recent refl1d development” | Brian Maranville (NIST) | C156, 8600
+13:00pm – 13:30pm | STFC update: Epic and Dev team structure | Andrew Caruana (STFC) | C156, 8600
+15:00pm – 15:20pm | Afternoon Break – Coffee and Drinks | All | C156, 8600
+15:20pm – 16:50pm | Nested sampler discussion – others may work on tasks | All | C156, 8600
+16:50-17:00 | Closing remarks | Mathieu Doucet | C156, 8600
 
 </details>
 
 <details>
-<summary>September 12, Thursday</summary>
+<summary>September 11, 2024</summary>
 
-| Date       | Time          | Event                                      | Lead                   | Place       |
-|------------|---------------|--------------------------------------------|------------------------|-------------|
-| September 12, 2024 | 8:45am – 9:00am | Opening Remarks                            | Mathieu Doucet         | C156, 8600  |
-| September 12, 2024 | 9:00am – 10:00am| Review PRs – finish work                    | All                    | C156, 8600  |
-| September 12, 2024 | 10:00am – 10:30am| Morning Break – Coffee and Drinks          | All                    | C156, 8600  |
-| September 12, 2024 | 10:30am – 12:00pm| Review PRs – finish work                    | All                    | C156, 8600  |
-| September 12, 2024 | 12:00pm – 12:45pm| Lunch & SasView development approach        | Jeff (NCNR)            | C156, 8600  |
-| September 12, 2024 | 12:45pm – 15:00pm| Wrap-up: update on what was achieved       | All                    | C156, 8600  |
-| September 12, 2024 | 15:00pm – 15:20pm| Afternoon Break – Coffee and Drinks         | All                    | C156, 8600  |
-| September 12, 2024 | 15:20pm – 16:50pm| Wrap-up: planning for next steps            | All                    | C156, 8600  |
-| September 12, 2024 | 16:50-17:00     | Closing remarks                            | Mathieu Doucet         | C156, 8600  |
+Time | Event | Lead | Place
+--- | --- | --- | ---
+8:45am – 9:00am | Opening Remarks | Mathieu Doucet | C156, 8600
+9:00am – 10:00am | Molgroups modeling package | David Hoogerheide (NIST) | C156, 8600
+10:00am – 10:30am | Morning Break – Coffee and Drinks | All | C156, 8600
+10:30am – 12:00pm | Curated examples for LLMs – others may work on tasks | All | C156, 8600
+12:00pm – 12:45pm | Lunch & LLM presentation | Changwoo Do | C156, 8600
+12:45pm – 15:00pm | Architecture – part III | All | C156, 8600
+15:00pm – 15:20pm | Afternoon Break – Coffee and Drinks | All | C156, 8600
+15:20pm – 16:50pm | Architecture – part IV | All | C156, 8600
+16:50-17:00 | Closing remarks | Mathieu Doucet | C156, 8600
+
+</details>
+
+<details>
+<summary>September 12, 2024</summary>
+
+Time | Event | Lead | Place
+--- | --- | --- | ---
+8:45am – 9:00am | Opening Remarks | Mathieu Doucet | C156, 8600
+9:00am – 10:00am | Review PRs – finish work | All | C156, 8600
+10:00am – 10:30am | Morning Break – Coffee and Drinks | All | C156, 8600
+10:30am – 12:00pm | Review PRs – finish work | All | C156, 8600
+12:00pm – 12:45pm | Lunch & SasView development approach | Jeff (NCNR) | C156, 8600
+12:45pm – 15:00pm | Wrap-up: update on what was achieved | All | C156, 8600
+15:00pm – 15:20pm | Afternoon Break – Coffee and Drinks | All | C156, 8600
+15:20pm – 16:50pm | Wrap-up: planning for next steps | All | C156, 8600
+16:50-17:00 | Closing remarks | Mathieu Doucet | C156, 8600
 
 </details>
 
