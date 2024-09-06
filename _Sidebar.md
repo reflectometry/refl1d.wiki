@@ -9,6 +9,7 @@
 ## Code Camps
 <details open><summary><a href="First-refl1d-Code-Camp">2024</a></summary>
 
+* [Development environment setup](Development-environment-setup)
 * [Bumps architecture](Bumps-architecture)
 * [Bumps fitting loop](bumps-fitting)
 * [Refl1D architecture](Refl1d-architecture)
