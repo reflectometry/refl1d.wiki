@@ -1,0 +1,20 @@
+# task list (self-assigned)
+
+*  Mat Doucet 
+   * [ ] creating repository for refl1d user models
+
+* Brian Maranville
+   * [ ] cleanup github actions for testing and deploying bumps
+   * [ ] cleanup github actions for testing and deploying refl1d
+
+* Jeff Krzywon
+   * [ ] add certificate signing workflow for MacOS deployment
+
+* Paul Kienzle
+   * [ ] pick minimum deployment python version
+   * [ ] write test cases for new constraint infrastructure in bumps
+
+* Andrew Caruana
+   * [ ] getting started on plotting API (possibly support matplotlib and plotly)
+   * [ ] finalize FreeMagnetismInterface class (rebase?)
+
