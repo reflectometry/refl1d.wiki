@@ -104,7 +104,7 @@ _(tentative)_
 * [ ] First pass at implementing a model-selection framework (nested sampler?) (Caruana)
 * [ ] capturing fit output programmatically (Krzywon)
 * [ ] Adding features to the model-builder 
-* [ ] Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data (Caruana)
+* [ ] Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data (Caruana) [**Assigned to Mat**]
 * document:
   * [ ] oversampling: what it does, how to choose the right sampling density
   * [ ] different interpretations of roughness at an interface for Nevot-Croce (blending) vs. microsteps (rotation) in magnetic samples
