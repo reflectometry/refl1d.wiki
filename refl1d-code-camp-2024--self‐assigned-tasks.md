@@ -16,6 +16,7 @@
 
 * Andrew Caruana
    * [ ] getting started on plotting API (possibly support matplotlib and plotly)
+   * [ ] finalize FreeMagnetismInterface class (rebase?)
 
 * Jose Borreguero
    * [ ] make sure everything is running in pytest
@@ -23,5 +24,4 @@
 * Glass 
    * [ ] code formatting and pre-commit (ruff)
    * [ ] code reorganization and cleanup
-   * [ ] finalize FreeMagnetismInterface class (rebase?)
 
