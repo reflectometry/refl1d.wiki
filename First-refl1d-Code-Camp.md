@@ -89,30 +89,33 @@ Time | Event | Lead | Place
 
 ## Work packages
 _(tentative)_
-* **Release bumps dataclass branch as main** (publish to pypi) (Kienzle)
-  * document changes
-  * check conda-forge status
-* **Release webview branch of refl1d as main** (publish to pypi) (Kienzle + Maranville)
-  * document changes
-  * register new conda-forge feedstock for refl1d
-* implement code signing workflow for MacOS (executables)
-* Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
-* First pass at implementing a model-selection framework (nested sampler?) (Caruana)
-* capturing fit output programmatically (Krzywon)
-* Adding features to the model-builder 
-* Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data (Caruana)
+* [ ] **Release bumps dataclass branch as main** 
+  * [x] manually merge recent changes to `master` branch into `webview` (Kienzle)
+  * [ ] publish to pypi
+  * [ ] document changes
+  * [ ] check conda-forge status
+* **Release webview branch of refl1d as main**
+  * [x] merge `webview` and `master` (Kienzle) 
+  * [ ] (publish to pypi) (Kienzle + Maranville)
+  * [ ] document changes
+  * [ ] register new conda-forge feedstock for refl1d
+* [ ] implement code signing workflow for MacOS (executables)
+* [ ] Defining an API for post-fit processing of parameter population statistics (generating graphs etc.)
+* [ ] First pass at implementing a model-selection framework (nested sampler?) (Caruana)
+* [ ] capturing fit output programmatically (Krzywon)
+* [ ] Adding features to the model-builder 
+* [ ] Implement half-polarized probe, that sums e.g. ++ and +- theory xs to compare to `+` summed data (Caruana)
 * document:
-  * oversampling: what it does, how to choose the right sampling density
-  * different interpretations of roughness at an interface for Nevot-Croce (blending) vs. microsteps (rotation) in magnetic samples
-* manually merge recent changes to `master` branch into `webview` (bugfixes)
-* Document/refactor existing layer types that are not commonly known/used.
-* Refactor "export" (Maranville)
-* merge cuda library backend (Maranville)
+  * [ ] oversampling: what it does, how to choose the right sampling density
+  * [ ] different interpretations of roughness at an interface for Nevot-Croce (blending) vs. microsteps (rotation) in magnetic samples
+* [ ] Document/refactor existing layer types that are not commonly known/used.
+* [ ] Refactor "export" (Maranville)
+* [ ] merge cuda library backend (Maranville)
 * improvements to file access
-  * remember working directory between starts
-* Create a new repo for curated examples to be used as a started point or for LLM training
-* implement "resume fit" for DREAM (Dave)
-* formalize "custom plot" for Fitness/Experiment classes (custom plot panels in GUI)
+  * [ ] remember working directory between starts
+* [ ] Create a new repo for curated examples to be used as a started point or for LLM training (Doucet)
+* [ ] implement "resume fit" for DREAM (Dave)
+* [ ] formalize "custom plot" for Fitness/Experiment classes (custom plot panels in GUI - Dave)
 
 ## Organizers
 - Brian Maranville [NIST]
