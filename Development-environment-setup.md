@@ -42,8 +42,8 @@ _(you can leave off the git installation if you already have a system git instal
 In a folder where you want to do your development, clone the repositories:
 
 ```sh
-git clone -b webview git@github.com:bumps/bumps.git
-git clone -b webview git@github.com:reflectometry/refl1d.git
+git clone git@github.com:bumps/bumps.git
+git clone git@github.com:reflectometry/refl1d.git
 ```
 
 ## installing bumps and refl1d packages in `editable` mode
