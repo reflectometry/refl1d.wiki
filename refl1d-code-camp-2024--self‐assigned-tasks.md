@@ -5,6 +5,13 @@
 
 * Brian Maranville
    * [ ] cleanup github actions for testing and deploying bumps
+      
+Publisher | Details |  
+-- | -- | --
+GitHub | Repository: bumps/bumps
+Workflow | deploy.yml
+Environment name | pypi_deployment
+
    * [ ] cleanup github actions for testing and deploying refl1d
 
 * Jeff Krzywon
