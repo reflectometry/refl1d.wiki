@@ -25,3 +25,8 @@
    * [ ] code formatting and pre-commit (ruff)
    * [ ] code reorganization and cleanup
 
+* David Hoogerheide
+   * [ ] Adding custom plots to GUI and Experiment object
+   * [ ] GUI resume functionality
+
+
