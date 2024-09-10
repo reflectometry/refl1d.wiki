@@ -17,7 +17,7 @@ Information will be available here: https://conference.sns.gov/event/441/
 People are staying at various hotels in Oak Ridge
 
 ## Agenda
-<details open>
+<details>
 <summary>September 9, 2024</summary>
 
 Time | Event | Lead | Place
@@ -36,7 +36,7 @@ Time | Event | Lead | Place
 
 </details>
 
-<details>
+<details open>
 <summary>September 10, 2024</summary>
 
 Time | Event | Lead | Place
